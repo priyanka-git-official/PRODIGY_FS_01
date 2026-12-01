@@ -1,0 +1,277 @@
+.admin-dashboard {
+  padding: 30px;
+  max-width: 1100px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+min-height: 100vh;
+}
+
+.admin-dashboard h1 {
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.admin-dashboard h2 {
+  color: #334155;
+  margin-top: 25px;
+}
+
+.admin-dashboard p {
+  color: #475569;
+  margin: 10px 0;
+}
+
+.admin-dashboard input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px;
+  margin: 15px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.admin-dashboard input:focus {
+  border-color: #2563eb;
+}
+
+.admin-dashboard hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 15px 0;
+}
+
+.admin-dashboard h1 {
+  font-size: 30px;
+}
+
+.admin-dashboard h2 {
+  font-size: 22px;
+}
+
+.user-card {
+  background-color: #ffffff;
+  padding: 18px;
+  margin: 15px 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.user-card p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.stats-card {
+  background-color: #eff6ff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  max-width: 250px;
+  border: 1px solid #bfdbfe;
+}
+
+.stats-card h3 {
+  color: #1e40af;
+  margin: 0 0 10px;
+}
+
+.stats-card p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1d4ed8;
+  margin: 0;
+}
+
+.role-badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.role-badge.admin {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.role-badge.user {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.logout-button {
+  background-color: #dc2626;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.logout-button:hover {
+  background-color: #b91c1c;
+}
+
+.delete-button {
+  background-color: #dc2626;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.delete-button:hover {
+  background-color: #b91c1c;
+}
+
+.edit-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  margin: 10px 8px 10px 0;
+}
+
+.edit-button:hover {
+  background-color: #1d4ed8;
+}
+
+.edit-form {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+}
+
+.edit-form input {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+}
+
+.admin-dashboard h1 {
+  color: #1e293b;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.admin-dashboard h2 {
+  color: #334155;
+  margin-bottom: 15px;
+}
+
+.user-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.user-card h3 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.user-card p {
+  color: #475569;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.edit-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.edit-button:hover {
+  background-color: #1d4ed8;
+}
+
+.delete-button {
+  background-color: #dc2626;
+  color: white;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background-color: #b91c1c;
+}
+
+.edit-form {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.edit-form h3 {
+  margin-bottom: 12px;
+  color: #1e293b;
+}
+
+.edit-form input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.edit-form button {
+  padding: 9px 15px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+}
+
+.edit-form button:hover {
+  background-color: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .admin-dashboard {
+    padding: 15px;
+  }
+
+  .user-card {
+    padding: 15px;
+  }
+
+  .edit-button,
+  .delete-button {
+    margin-bottom: 10px;
+  }
+}
