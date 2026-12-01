@@ -48,7 +48,7 @@ Installation and Setup
 
 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/priyanka-git-official/PRODIGY_FS_01.git
 cd secure-authentication
 
 2. Set up the Backend
